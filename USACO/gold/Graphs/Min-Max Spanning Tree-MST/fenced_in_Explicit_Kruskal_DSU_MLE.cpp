@@ -220,7 +220,7 @@ int main(){
     for(ll i = 0; i < n; i++)cin >> x[i];
     for(ll i = 0; i < m; i++)cin >> y[i];
     x[n] = 0; x[n + 1] =  A; // 0 is the lower limit for the vertical fence, A is the upper
-    y[m] = 0; y[m + 1] =  A; // 0 is the lower limit for the horizontal fence, B is the upper
+    y[m] = 0; y[m + 1] =  B; // 0 is the lower limit for the horizontal fence, B is the upper
 
     // Treat each rectangular created by fences as node -> merge all nodes in a CC
     // For example:
